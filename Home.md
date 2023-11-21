@@ -1,2 +1,1 @@
-Welcome to the memo_re wiki!
-wikiwiki
+Well begun is half done!
